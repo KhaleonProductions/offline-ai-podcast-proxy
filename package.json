@@ -1,0 +1,7 @@
+{
+  "name": "offline-ai-podcast-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless proxy that adds Podcast Index API auth server-side so the app never ships the key."
+}
